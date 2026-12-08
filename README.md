@@ -1,78 +1,98 @@
-<<<<<<< HEAD
-# Car Rental Project
+# Car Rental System
 
-The Car Rental project is a comprehensive MERN stack web application tailored for small rental companies. It encompasses end-to-end functionality, including user authentication, booking management, and admin features. This application is built using Node.js, Express.js, React.js, Redux, MongoDB, and Mongoose.
+A full-stack car rental web application built with the MERN stack. The project provides a React interface backed by an Express API and MongoDB data models for cars, users, and bookings.
 
-## Project Features
+**Live demo:** [car-rental-p1wz.vercel.app](https://car-rental-p1wz.vercel.app/)
 
-- User authentication for secure access to the platform.
-- Booking management system for efficient rental services.
-- Admin dashboard with specialized features for company management.
+## Features
 
-## Live Link
+- View available cars.
+- Add, edit, and delete car records through the car API.
+- Register and log in users.
+- Create car bookings and retrieve booking records.
+- Stripe payment integration is present in the booking API (configure credentials safely before use).
 
-[Click here to visit Car Rental](<https://car-rental-p1wz.vercel.app/>)
+## Technology stack
 
-## How to Use
+| Area | Technologies |
+| --- | --- |
+| Frontend | React 18, React Router, Redux, Ant Design, Axios |
+| Backend | Node.js, Express |
+| Database | MongoDB, Mongoose |
+| Payments | Stripe integration |
 
-1. Clone the repository:
+## Project structure
 
-```bash
-
+```text
+Car-Rental-System/
+├── client/             # React frontend
+├── models/             # Mongoose models
+├── routes/             # Cars, users, and bookings API routes
+├── db.js               # MongoDB connection
+├── server.js           # Express application
+├── package.json        # Backend dependencies
+└── vercel.json         # Vercel routing configuration
 ```
 
-2. Install dependencies for both the server and client:
+## Prerequisites
+
+- Node.js and npm
+- A MongoDB database
+- Stripe test credentials if you intend to exercise the payment flow
+
+## Local development
+
+### 1. Clone the repository
 
 ```bash
-cd CarRental
+git clone https://github.com/SyedZaki03/Car-Rental-System.git
+cd Car-Rental-System
+```
+
+### 2. Install backend dependencies
+
+```bash
 npm install
+```
+
+### 3. Install frontend dependencies
+
+Open a second terminal from the repository root:
+
+```bash
 cd client
 npm install
 ```
 
-3. Start the server and client:
+### 4. Start the backend
+
+From the repository root:
 
 ```bash
-# In the main project directory
-npm run dev
+node server.js
 ```
 
-4. Open your browser and visit `http://localhost:3000` to start using Car Rental.
+The Express server uses port `5000` by default.
 
-## Project Structure
+### 5. Start the frontend
 
-- `client`: Contains the React.js frontend of the project.
-- `server`: Contains the Node.js and Express.js backend of the project.
+From the `client/` directory:
 
-## Screenshots
+```bash
+npm start
+```
 
-<img width="1440" alt="CarRental 1" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/bbe56b53-c3fa-47e7-bf97-62db012950a1">
-<br><br>
-<img width="1440" alt="CarRental 2" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/89a8c5fa-e00f-4904-80c4-33d10f554a23">
-<br><br>
-<img width="1023" alt="CarRental 3" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/f673c18a-6d47-4e9d-9176-7e76339b5044">
-<br><br>
-<img width="1024" alt="CarRental 4" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/69a685c1-0292-4ad6-822c-7f1410776e9e">
-<br><br>
-<img width="1026" alt="CarRental 5" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/b081b2d8-943f-4151-bcea-77961d3212a7">
-<br><br>
-<img width="1022" alt="CarRental 6" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/aa000364-7f97-4fcb-9486-41a14d869ec2">
-<br><br>
-<img width="1038" alt="CarRental 7" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/bf666a46-3c02-492e-9ede-7fd4a5411cd3">
-<br><br>
-<img width="1042" alt="CarRental 8" src="https://github.com/pjyotianwar/Car-Rental/assets/70092582/4b5011a5-5191-463e-99e9-9f7222363512">
+The React development server starts on its default local port. The client package is configured to proxy API requests to `http://localhost:5000`.
 
-## Contributing
+## Security notice
 
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+**Do not deploy this repository in its current state.** The current source contains credentials embedded in backend files, including database and payment configuration. Rotate any exposed credentials immediately, move secrets into environment variables, and ensure they are excluded from Git before using the application or sharing a deployment. The current user login implementation also needs a security review before production use.
 
-## License
+## Notes
 
-[MIT](LICENSE)
+- The backend package currently does not define a `dev` or `start` script; use `node server.js` as shown above.
+- The live demo link is retained from the project's previous documentation. Availability and current functionality may change.
 
-## Acknowledgements
+---
 
-- Special thanks to the developers and contributors of the libraries and technologies used in this project.
-=======
-# Car-Rental-System
->>>>>>> 774271471b6eece73e590cd74bee321d51c67414
+Built as a learning and portfolio project by [Syed Zaki Ul Hassan](https://github.com/SyedZaki03).
